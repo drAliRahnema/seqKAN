@@ -1,0 +1,103 @@
+Starting PCAP to CSV conversion for all files in: ds and its subdirectories.
+An unexpected error occurred with file ds/ISCX-Tor-NonTor/Tor/Torrent01.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebookchat3.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/AIMchat1.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/AIMchat2.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebookchat1.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebookchat2.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebook_audio1b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebook_audio2b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebook_audio3.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebook_audio4.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebook_video1b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01/facebook_video2b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/hangouts_audio2b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/gmailchat1.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/gmailchat2.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/gmailchat3.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/hangouts_audio1b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/hangouts_audio3.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/hangouts_audio4.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/hangouts_video1b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/hangouts_video2b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/ICQchat1.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02/ICQchat2.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/scp1.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/sftp1.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_audio1b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_audio2b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_audio3.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_audio4.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_file4.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_file5.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_file6.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_file7.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_video1b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_video2b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/voipbuster1b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/voipbuster2b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/voipbuster3b.pcapng: invalid tcpdump header
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03/skype_file8.pcapng: invalid tcpdump header
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_aim_chat1a.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_aim_chat1a.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_aim_chat1b.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_aim_chat1b.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_bittorrent.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_bittorrent.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_email2a.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_email2a.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_email2b.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_email2b.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_facebook_audio2.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_facebook_audio2.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_facebook_chat1a.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_facebook_chat1a.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_facebook_chat1b.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_facebook_chat1b.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_ftps_A.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_ftps_A.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_ftps_B.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_ftps_B.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_hangouts_audio1.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_hangouts_audio1.pcap.
+An unexpected error occurred with file ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_hangouts_audio2.pcap: invalid tcpdump header
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_hangouts_chat1a.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_hangouts_chat1a.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_hangouts_chat1b.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPS-01/vpn_hangouts_chat1b.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_icq_chat1a.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_icq_chat1a.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_icq_chat1b.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_icq_chat1b.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_netflix_A.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_netflix_A.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_sftp_A.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_sftp_A.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_sftp_B.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_sftp_B.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_audio1.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_audio1.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_audio2.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_audio2.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_chat1a.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_chat1a.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_chat1b.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_chat1b.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_files1a.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_files1a.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_files1b.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_skype_files1b.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_spotify_A.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_spotify_A.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_vimeo_A.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_vimeo_A.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_vimeo_B.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_vimeo_B.pcap.
+Processing pcap: ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_youtube_A.pcap
+  No processable TCP/UDP flows found in ds/ISCX-VPN-NonVPN/VPN-PCAPs-02/vpn_youtube_A.pcap.
+
+--- Pcap to CSV Processing Summary ---
+Total PCAP files processed in this run: 28
+Total PCAP files skipped (CSV already existed): 159
+
+--- Total PCAP to CSV processing finished in 20.66 seconds ---

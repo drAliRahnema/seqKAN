@@ -1,0 +1,1279 @@
+Searching for .csv files in base directory: ds
+Found 159 .csv files. Starting organization process...
+
+--- DEBUG INFO ---
+File: aimchat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'aimchat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: AIM_Chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'aim_chat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: browsing.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'browsing'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: browsing2-1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'browsing2_1'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: browsing2-2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'browsing2_2'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: browsing2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'browsing2'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: browsing_ara.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'browsing_ara'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: browsing_ara2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'browsing_ara2'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: browsing_ger.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'browsing_ger'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Email_IMAP_filetransfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'email_imap_filetransfer'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'email', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: facebookchat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'facebookchat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_Audio.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'facebook_audio'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'voip', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'facebook_chat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Facebook_Voice_Workstation.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'facebook_voice_workstation'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'voip', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: FTP_filetransfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'ftp_filetransfer'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: hangoutschat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'hangoutschat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Hangouts_voice_Workstation.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'hangouts_voice_workstation'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'voip', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Hangout_Audio.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'hangout_audio'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'voip', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: hangout_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'hangout_chat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: icqchat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'icqchat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: ICQ_Chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'icq_chat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: p2p_multipleSpeed.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'p2p_multiplespeed'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: p2p_multipleSpeed2-1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'p2p_multiplespeed2_1'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: p2p_vuze.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'p2p_vuze'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: p2p_vuze2-1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'p2p_vuze2_1'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: POP_filetransfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'pop_filetransfer'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: SFTP_filetransfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'sftp_filetransfer'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: skypechat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'skypechat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Skype_Audio.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'skype_audio'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'voip', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'skype_chat'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_transfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'skype_transfer'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Skype_Voice_Workstation.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'skype_voice_workstation'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'voip', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'spotify'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify2-1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'spotify2_1'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify2-2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'spotify2_2'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'spotify2'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: spotifyAndrew.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'spotifyandrew'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: ssl.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'ssl'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: SSL_Browsing.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'ssl_browsing'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Vimeo_Workstation.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'vimeo_workstation'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Workstation_Thunderbird_Imap.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'workstation_thunderbird_imap'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'email', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Workstation_Thunderbird_POP.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'workstation_thunderbird_pop'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'email', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Youtube_Flash_Workstation.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'youtube_flash_workstation'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: Youtube_HTML5_Workstation.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/NonTor
+  Normalized Filename Base for Class Matching: 'youtube_html5_workstation'
+  Status Folder Name for Crypto Logic: 'nontor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'NonTor'
+--------------------
+
+--- DEBUG INFO ---
+File: AUDIO_spotifygateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'audio_spotifygateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: AUDIO_tor_spotify.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'audio_tor_spotify'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: AUDIO_tor_spotify2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'audio_tor_spotify2'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: BROWSING_gate_SSL_Browsing.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'browsing_gate_ssl_browsing'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: BROWSING_ssl_browsing_gateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'browsing_ssl_browsing_gateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: BROWSING_tor_browsing_ara.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'browsing_tor_browsing_ara'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: BROWSING_tor_browsing_ger.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'browsing_tor_browsing_ger'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: BROWSING_tor_browsing_mam.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'browsing_tor_browsing_mam'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: BROWSING_tor_browsing_mam2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'browsing_tor_browsing_mam2'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_aimchatgateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_aimchatgateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_facebookchatgateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_facebookchatgateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_gate_AIM_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_gate_aim_chat'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_gate_facebook_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_gate_facebook_chat'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_gate_hangout_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_gate_hangout_chat'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_gate_ICQ_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_gate_icq_chat'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_gate_skype_chat.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_gate_skype_chat'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_hangoutschatgateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_hangoutschatgateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_icqchatgateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_icqchatgateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: CHAT_skypechatgateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'chat_skypechatgateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'chat', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: FILE-TRANSFER_gate_FTP_transfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'file_transfer_gate_ftp_transfer'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: FILE-TRANSFER_gate_SFTP_filetransfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'file_transfer_gate_sftp_filetransfer'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: FILE-TRANSFER_tor_skype_transfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'file_transfer_tor_skype_transfer'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: MAIL_Gateway_Thunderbird_Imap.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'mail_gateway_thunderbird_imap'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'email', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: MAIL_Gateway_Thunderbird_POP.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'mail_gateway_thunderbird_pop'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'email', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: MAIL_gate_Email_IMAP_filetransfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'mail_gate_email_imap_filetransfer'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'email', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: MAIL_gate_POP_filetransfer.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'mail_gate_pop_filetransfer'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'file_transfer', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: P2P_tor_p2p_multipleSpeed.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'p2p_tor_p2p_multiplespeed'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: P2P_tor_p2p_vuze.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'p2p_tor_p2p_vuze'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torFacebook.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'torfacebook'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torGoogle.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'torgoogle'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torTwitter.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'tortwitter'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'browsing', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torVimeo1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'torvimeo1'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torVimeo2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'torvimeo2'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torVimeo3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'torvimeo3'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torYoutube1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'toryoutube1'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torYoutube2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'toryoutube2'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: torYoutube3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'toryoutube3'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: tor_p2p_multipleSpeed2-1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'tor_p2p_multiplespeed2_1'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: tor_p2p_vuze-2-1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'tor_p2p_vuze_2_1'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'p2p', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: tor_spotify2-1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'tor_spotify2_1'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: tor_spotify2-2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'tor_spotify2_2'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'streaming_audio', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: VIDEO_Vimeo_Gateway.csv, Original CSV Dir (original_file_root_path): ds/ISCX-Tor-NonTor/Tor
+  Normalized Filename Base for Class Matching: 'video_vimeo_gateway'
+  Status Folder Name for Crypto Logic: 'tor'
+  Dataset Folder Name for Crypto Logic: 'iscx-tor-nontor'
+  Determined Class: 'video', Crypto: 'Tor'
+--------------------
+
+--- DEBUG INFO ---
+File: aim_chat_3a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'aim_chat_3a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: aim_chat_3b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'aim_chat_3b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: email1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'email1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'email', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: email1b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'email1b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'email', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: email2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'email2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'email', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: email2b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'email2b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'email', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_audio1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'facebook_audio1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_audio2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'facebook_audio2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_chat_4a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'facebook_chat_4a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_chat_4b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'facebook_chat_4b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_video1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'facebook_video1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: facebook_video2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-01
+  Normalized Filename Base for Class Matching: 'facebook_video2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-01'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: ftps_down_1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'ftps_down_1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: ftps_down_1b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'ftps_down_1b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: ftps_up_2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'ftps_up_2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: ftps_up_2b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'ftps_up_2b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: hangouts_audio1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'hangouts_audio1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: hangouts_audio2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'hangouts_audio2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: hangouts_chat_4a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'hangouts_chat_4a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: hangouts_video2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'hangouts_video2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: hangout_chat_4b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'hangout_chat_4b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: icq_chat_3a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'icq_chat_3a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: icq_chat_3b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'icq_chat_3b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: netflix1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'netflix1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: netflix2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'netflix2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: netflix3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'netflix3'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: netflix4.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'netflix4'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpDown1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpdown1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpDown2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpdown2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpDown3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpdown3'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpDown4.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpdown4'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpDown5.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpdown5'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpDown6.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpdown6'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpUp1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpup1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpUp2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpup2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpUp3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpup3'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpUp5.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpup5'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: scpUp6.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'scpup6'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: sftpDown1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'sftpdown1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: sftpDown2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'sftpdown2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: sftpUp1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'sftpup1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: sftp_down_3a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'sftp_down_3a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: sftp_down_3b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'sftp_down_3b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: sftp_up_2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'sftp_up_2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: sftp_up_2b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'sftp_up_2b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_audio1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_audio1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_audio2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_audio2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_chat1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_chat1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_chat1b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_chat1b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'chat', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_file1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_file1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_file2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_file2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_file3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_file3'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'file_transfer', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_video1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_video1a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: skype_video2a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'skype_video2a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'spotify1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'streaming_audio', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'spotify2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'streaming_audio', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'spotify3'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'streaming_audio', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: spotify4.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'spotify4'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'streaming_audio', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: vimeo1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'vimeo1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: vimeo2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'vimeo2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: vimeo3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'vimeo3'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: vimeo4.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'vimeo4'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: voipbuster_4a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'voipbuster_4a'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: voipbuster_4b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'voipbuster_4b'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: youtube1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'youtube1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: youtube2.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'youtube2'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: youtube3.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'youtube3'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: youtube4.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'youtube4'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: youtube5.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'youtube5'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: youtube6.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'youtube6'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: youtubeHTML5_1.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/NonVPN-PCAPs-03
+  Normalized Filename Base for Class Matching: 'youtubehtml5_1'
+  Status Folder Name for Crypto Logic: 'nonvpn-pcaps-03'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'video', Crypto: 'NonVPN'
+--------------------
+
+--- DEBUG INFO ---
+File: vpn_voipbuster1a.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/VPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'vpn_voipbuster1a'
+  Status Folder Name for Crypto Logic: 'vpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'VPN'
+--------------------
+
+--- DEBUG INFO ---
+File: vpn_voipbuster1b.csv, Original CSV Dir (original_file_root_path): ds/ISCX-VPN-NonVPN/VPN-PCAPs-02
+  Normalized Filename Base for Class Matching: 'vpn_voipbuster1b'
+  Status Folder Name for Crypto Logic: 'vpn-pcaps-02'
+  Dataset Folder Name for Crypto Logic: 'iscx-vpn-nonvpn'
+  Determined Class: 'voip', Crypto: 'VPN'
+--------------------
+
+--- CSV Organization Complete ---
+Total files processed: 159
+Successfully organized: 159 files into 'output_data/csv_files_organized_for_converter'
+Skipped due to unknown class/crypto or errors: 0 files

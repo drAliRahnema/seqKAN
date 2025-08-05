@@ -1,0 +1,8 @@
+[2025-06-25 10:58:57 - INFO] - Setting up output directories...
+[2025-06-25 10:58:57 - INFO] - Starting Ablation Study for 'NonVPN' | Device: CUDA
+[2025-06-25 10:58:57 - INFO] - ===== Starting Experiment: KAN+ODE+RKHS =====
+[2025-06-25 10:58:57 - INFO] - Preparing DataLoaders for Flat model type...
+[2025-06-25 10:58:58 - INFO] - Setting up model: KAN+ODE+RKHS with config: {'encoder_type': 'kan', 'use_ode': True, 'use_rkhs': True, 'hidden_dim': 32, 'rkhs_dim': 128, 'ode_tolerance': 0.01}
+checkpoint directory created: ./model
+saving model version 0.0
+[2025-06-25 10:58:58 - INFO] - Model 'KAN+ODE+RKHS' created with 66,792 trainable parameters.

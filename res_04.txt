@@ -1,0 +1,97 @@
+
+Creating multiclass dataset for crypto statuses: ['NonVPN']
+  Loading data for crypto status: NonVPN
+    Loaded 57581 samples from output_data/npy_temp_files/voip/NonVPN/voip_NonVPN_ode_const_20.npy
+    Loaded 115092 samples from output_data/npy_temp_files/video/NonVPN/video_NonVPN_ode_const_20.npy
+    Loaded 439849 samples from output_data/npy_temp_files/file_transfer/NonVPN/file_transfer_NonVPN_ode_const_20.npy
+    Loaded 2724 samples from output_data/npy_temp_files/chat/NonVPN/chat_NonVPN_ode_const_20.npy
+    Warning: NPY file not found for browsing/NonVPN: output_data/npy_temp_files/browsing/NonVPN/browsing_NonVPN_ode_const_20.npy. Skipping.
+    Loaded 859 samples from output_data/npy_temp_files/email/NonVPN/email_NonVPN_ode_const_20.npy
+    Warning: NPY file not found for p2p/NonVPN: output_data/npy_temp_files/p2p/NonVPN/p2p_NonVPN_ode_const_20.npy. Skipping.
+    Loaded 1869 samples from output_data/npy_temp_files/streaming_audio/NonVPN/streaming_audio_NonVPN_ode_const_20.npy
+Warning: The following target classes are missing from the combined data for ['NonVPN']: ['browsing', 'p2p']
+
+Total samples combined for ['NonVPN']: 617974
+Shape of X_final: (617974, 2, 20), Shape of y_final: (617974,)
+Class distribution in final dataset for ['NonVPN']: {0: 57581, 1: 115092, 2: 439849, 3: 2724, 5: 859, 7: 1869}
+
+Dataset split for ['NonVPN']:
+  Training set: X_train shape (444941, 2, 20), y_train shape (444941,)
+  Validation set: X_val shape (49438, 2, 20), y_val shape (49438,)
+  Test set: X_test shape (123595, 2, 20), y_test shape (123595,)
+
+Successfully saved multiclass dataset components for 'NonVPN' to: output_data/final_dataset/dataset_NonVPN
+  Used filename prefix: multiclass_NonVPN_const_20
+
+Creating multiclass dataset for crypto statuses: ['VPN']
+  Loading data for crypto status: VPN
+    Loaded 35943 samples from output_data/npy_temp_files/voip/VPN/voip_VPN_ode_const_20.npy
+    Warning: NPY file not found for video/VPN: output_data/npy_temp_files/video/VPN/video_VPN_ode_const_20.npy. Skipping.
+    Warning: NPY file not found for file_transfer/VPN: output_data/npy_temp_files/file_transfer/VPN/file_transfer_VPN_ode_const_20.npy. Skipping.
+    Warning: NPY file not found for chat/VPN: output_data/npy_temp_files/chat/VPN/chat_VPN_ode_const_20.npy. Skipping.
+    Warning: NPY file not found for browsing/VPN: output_data/npy_temp_files/browsing/VPN/browsing_VPN_ode_const_20.npy. Skipping.
+    Warning: NPY file not found for email/VPN: output_data/npy_temp_files/email/VPN/email_VPN_ode_const_20.npy. Skipping.
+    Warning: NPY file not found for p2p/VPN: output_data/npy_temp_files/p2p/VPN/p2p_VPN_ode_const_20.npy. Skipping.
+    Warning: NPY file not found for streaming_audio/VPN: output_data/npy_temp_files/streaming_audio/VPN/streaming_audio_VPN_ode_const_20.npy. Skipping.
+Warning: The following target classes are missing from the combined data for ['VPN']: ['video', 'file_transfer', 'chat', 'browsing', 'email', 'p2p', 'streaming_audio']
+
+Total samples combined for ['VPN']: 35943
+Shape of X_final: (35943, 2, 20), Shape of y_final: (35943,)
+Class distribution in final dataset for ['VPN']: {0: 35943}
+
+Dataset split for ['VPN']:
+  Training set: X_train shape (25878, 2, 20), y_train shape (25878,)
+  Validation set: X_val shape (2876, 2, 20), y_val shape (2876,)
+  Test set: X_test shape (7189, 2, 20), y_test shape (7189,)
+
+Successfully saved multiclass dataset components for 'VPN' to: output_data/final_dataset/dataset_VPN
+  Used filename prefix: multiclass_VPN_const_20
+
+Creating multiclass dataset for crypto statuses: ['NonTor']
+  Loading data for crypto status: NonTor
+    Loaded 66859 samples from output_data/npy_temp_files/voip/NonTor/voip_NonTor_ode_const_20.npy
+    Loaded 142909 samples from output_data/npy_temp_files/video/NonTor/video_NonTor_ode_const_20.npy
+    Loaded 165336 samples from output_data/npy_temp_files/file_transfer/NonTor/file_transfer_NonTor_ode_const_20.npy
+    Loaded 1773 samples from output_data/npy_temp_files/chat/NonTor/chat_NonTor_ode_const_20.npy
+    Loaded 61853 samples from output_data/npy_temp_files/browsing/NonTor/browsing_NonTor_ode_const_20.npy
+    Loaded 16689 samples from output_data/npy_temp_files/email/NonTor/email_NonTor_ode_const_20.npy
+    Loaded 504220 samples from output_data/npy_temp_files/p2p/NonTor/p2p_NonTor_ode_const_20.npy
+    Loaded 20981 samples from output_data/npy_temp_files/streaming_audio/NonTor/streaming_audio_NonTor_ode_const_20.npy
+
+Total samples combined for ['NonTor']: 980620
+Shape of X_final: (980620, 2, 20), Shape of y_final: (980620,)
+Class distribution in final dataset for ['NonTor']: {0: 66859, 1: 142909, 2: 165336, 3: 1773, 4: 61853, 5: 16689, 6: 504220, 7: 20981}
+
+Dataset split for ['NonTor']:
+  Training set: X_train shape (706046, 2, 20), y_train shape (706046,)
+  Validation set: X_val shape (78450, 2, 20), y_val shape (78450,)
+  Test set: X_test shape (196124, 2, 20), y_test shape (196124,)
+
+Successfully saved multiclass dataset components for 'NonTor' to: output_data/final_dataset/dataset_NonTor
+  Used filename prefix: multiclass_NonTor_const_20
+
+Creating multiclass dataset for crypto statuses: ['Tor']
+  Loading data for crypto status: Tor
+    Warning: NPY file not found for voip/Tor: output_data/npy_temp_files/voip/Tor/voip_Tor_ode_const_20.npy. Skipping.
+    Loaded 77587 samples from output_data/npy_temp_files/video/Tor/video_Tor_ode_const_20.npy
+    Loaded 201400 samples from output_data/npy_temp_files/file_transfer/Tor/file_transfer_Tor_ode_const_20.npy
+    Loaded 999 samples from output_data/npy_temp_files/chat/Tor/chat_Tor_ode_const_20.npy
+    Loaded 33172 samples from output_data/npy_temp_files/browsing/Tor/browsing_Tor_ode_const_20.npy
+    Loaded 15319 samples from output_data/npy_temp_files/email/Tor/email_Tor_ode_const_20.npy
+    Loaded 276568 samples from output_data/npy_temp_files/p2p/Tor/p2p_Tor_ode_const_20.npy
+    Loaded 21080 samples from output_data/npy_temp_files/streaming_audio/Tor/streaming_audio_Tor_ode_const_20.npy
+Warning: The following target classes are missing from the combined data for ['Tor']: ['voip']
+
+Total samples combined for ['Tor']: 626125
+Shape of X_final: (626125, 2, 20), Shape of y_final: (626125,)
+Class distribution in final dataset for ['Tor']: {1: 77587, 2: 201400, 3: 999, 4: 33172, 5: 15319, 6: 276568, 7: 21080}
+
+Dataset split for ['Tor']:
+  Training set: X_train shape (450810, 2, 20), y_train shape (450810,)
+  Validation set: X_val shape (50090, 2, 20), y_val shape (50090,)
+  Test set: X_test shape (125225, 2, 20), y_test shape (125225,)
+
+Successfully saved multiclass dataset components for 'Tor' to: output_data/final_dataset/dataset_Tor
+  Used filename prefix: multiclass_Tor_const_20
+
+--- Dataset generation process complete. Check folder: output_data/final_dataset ---

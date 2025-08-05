@@ -1,0 +1,247 @@
+
+Starting CSV to NPY conversion from: output_data/csv_files_organized_for_converter
+Parameters: OFFSET_PACKETS=15, MIN_PACKETS_AFTER_OFFSET=20, MIN_TOTAL_FLOW_LENGTH=35
+
+Processing CSVs for Category: 'browsing' / 'NonTor' from path: output_data/csv_files_organized_for_converter/browsing/NonTor
+  Processing 59807 flow rows from browsing/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/browsing/NonTor:
+      Total rows input: 59807
+      Rows processed (met basic criteria): 59807
+      Rows skipped (too short before offset): 54877
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 4929
+      Total valid NPY segments generated: 61853
+  Saved NPY: output_data/npy_temp_files/browsing/NonTor/browsing_NonTor_ode_const_20.npy with shape (61853, 2, 20)
+
+Processing CSVs for Category: 'browsing' / 'Tor' from path: output_data/csv_files_organized_for_converter/browsing/Tor
+  Processing 68 flow rows from browsing/Tor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/browsing/Tor:
+      Total rows input: 68
+      Rows processed (met basic criteria): 68
+      Rows skipped (too short before offset): 34
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 33
+      Total valid NPY segments generated: 33172
+  Saved NPY: output_data/npy_temp_files/browsing/Tor/browsing_Tor_ode_const_20.npy with shape (33172, 2, 20)
+
+Processing CSVs for Category: 'chat' / 'NonTor' from path: output_data/csv_files_organized_for_converter/chat/NonTor
+  Processing 627 flow rows from chat/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/chat/NonTor:
+      Total rows input: 627
+      Rows processed (met basic criteria): 627
+      Rows skipped (too short before offset): 536
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 90
+      Total valid NPY segments generated: 1773
+  Saved NPY: output_data/npy_temp_files/chat/NonTor/chat_NonTor_ode_const_20.npy with shape (1773, 2, 20)
+
+Processing CSVs for Category: 'chat' / 'NonVPN' from path: output_data/csv_files_organized_for_converter/chat/NonVPN
+  Processing 7644 flow rows from chat/NonVPN for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/chat/NonVPN:
+      Total rows input: 7644
+      Rows processed (met basic criteria): 7644
+      Rows skipped (too short before offset): 7480
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 163
+      Total valid NPY segments generated: 2724
+  Saved NPY: output_data/npy_temp_files/chat/NonVPN/chat_NonVPN_ode_const_20.npy with shape (2724, 2, 20)
+
+Processing CSVs for Category: 'chat' / 'Tor' from path: output_data/csv_files_organized_for_converter/chat/Tor
+  Processing 32 flow rows from chat/Tor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/chat/Tor:
+      Total rows input: 32
+      Rows processed (met basic criteria): 32
+      Rows skipped (too short before offset): 12
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 20
+      Total valid NPY segments generated: 999
+  Saved NPY: output_data/npy_temp_files/chat/Tor/chat_Tor_ode_const_20.npy with shape (999, 2, 20)
+
+Processing CSVs for Category: 'email' / 'NonTor' from path: output_data/csv_files_organized_for_converter/email/NonTor
+  Processing 581 flow rows from email/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/email/NonTor:
+      Total rows input: 581
+      Rows processed (met basic criteria): 581
+      Rows skipped (too short before offset): 427
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 153
+      Total valid NPY segments generated: 16689
+  Saved NPY: output_data/npy_temp_files/email/NonTor/email_NonTor_ode_const_20.npy with shape (16689, 2, 20)
+
+Processing CSVs for Category: 'email' / 'NonVPN' from path: output_data/csv_files_organized_for_converter/email/NonVPN
+  Processing 5769 flow rows from email/NonVPN for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/email/NonVPN:
+      Total rows input: 5769
+      Rows processed (met basic criteria): 5769
+      Rows skipped (too short before offset): 5645
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 123
+      Total valid NPY segments generated: 859
+  Saved NPY: output_data/npy_temp_files/email/NonVPN/email_NonVPN_ode_const_20.npy with shape (859, 2, 20)
+
+Processing CSVs for Category: 'email' / 'Tor' from path: output_data/csv_files_organized_for_converter/email/Tor
+  Processing 10 flow rows from email/Tor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/email/Tor:
+      Total rows input: 10
+      Rows processed (met basic criteria): 10
+      Rows skipped (too short before offset): 4
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 5
+      Total valid NPY segments generated: 15319
+  Saved NPY: output_data/npy_temp_files/email/Tor/email_Tor_ode_const_20.npy with shape (15319, 2, 20)
+
+Processing CSVs for Category: 'file_transfer' / 'NonTor' from path: output_data/csv_files_organized_for_converter/file_transfer/NonTor
+  Processing 3473 flow rows from file_transfer/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/file_transfer/NonTor:
+      Total rows input: 3473
+      Rows processed (met basic criteria): 3473
+      Rows skipped (too short before offset): 1800
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 1672
+      Total valid NPY segments generated: 165336
+  Saved NPY: output_data/npy_temp_files/file_transfer/NonTor/file_transfer_NonTor_ode_const_20.npy with shape (165336, 2, 20)
+
+Processing CSVs for Category: 'file_transfer' / 'NonVPN' from path: output_data/csv_files_organized_for_converter/file_transfer/NonVPN
+  Processing 2353 flow rows from file_transfer/NonVPN for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/file_transfer/NonVPN:
+      Total rows input: 2353
+      Rows processed (met basic criteria): 2353
+      Rows skipped (too short before offset): 2108
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 244
+      Total valid NPY segments generated: 439849
+  Saved NPY: output_data/npy_temp_files/file_transfer/NonVPN/file_transfer_NonVPN_ode_const_20.npy with shape (439849, 2, 20)
+
+Processing CSVs for Category: 'file_transfer' / 'Tor' from path: output_data/csv_files_organized_for_converter/file_transfer/Tor
+  Processing 14 flow rows from file_transfer/Tor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/file_transfer/Tor:
+      Total rows input: 14
+      Rows processed (met basic criteria): 14
+      Rows skipped (too short before offset): 3
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 11
+      Total valid NPY segments generated: 201400
+  Saved NPY: output_data/npy_temp_files/file_transfer/Tor/file_transfer_Tor_ode_const_20.npy with shape (201400, 2, 20)
+
+Processing CSVs for Category: 'p2p' / 'NonTor' from path: output_data/csv_files_organized_for_converter/p2p/NonTor
+  Processing 36632 flow rows from p2p/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/p2p/NonTor:
+      Total rows input: 36632
+      Rows processed (met basic criteria): 36632
+      Rows skipped (too short before offset): 34334
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 2298
+      Total valid NPY segments generated: 504220
+  Saved NPY: output_data/npy_temp_files/p2p/NonTor/p2p_NonTor_ode_const_20.npy with shape (504220, 2, 20)
+
+Processing CSVs for Category: 'p2p' / 'Tor' from path: output_data/csv_files_organized_for_converter/p2p/Tor
+  Processing 40 flow rows from p2p/Tor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/p2p/Tor:
+      Total rows input: 40
+      Rows processed (met basic criteria): 40
+      Rows skipped (too short before offset): 14
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 26
+      Total valid NPY segments generated: 276568
+  Saved NPY: output_data/npy_temp_files/p2p/Tor/p2p_Tor_ode_const_20.npy with shape (276568, 2, 20)
+
+Processing CSVs for Category: 'streaming_audio' / 'NonTor' from path: output_data/csv_files_organized_for_converter/streaming_audio/NonTor
+  Processing 2011 flow rows from streaming_audio/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/streaming_audio/NonTor:
+      Total rows input: 2011
+      Rows processed (met basic criteria): 2011
+      Rows skipped (too short before offset): 1125
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 886
+      Total valid NPY segments generated: 20981
+  Saved NPY: output_data/npy_temp_files/streaming_audio/NonTor/streaming_audio_NonTor_ode_const_20.npy with shape (20981, 2, 20)
+
+Processing CSVs for Category: 'streaming_audio' / 'NonVPN' from path: output_data/csv_files_organized_for_converter/streaming_audio/NonVPN
+  Processing 417 flow rows from streaming_audio/NonVPN for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/streaming_audio/NonVPN:
+      Total rows input: 417
+      Rows processed (met basic criteria): 417
+      Rows skipped (too short before offset): 371
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 45
+      Total valid NPY segments generated: 1869
+  Saved NPY: output_data/npy_temp_files/streaming_audio/NonVPN/streaming_audio_NonVPN_ode_const_20.npy with shape (1869, 2, 20)
+
+Processing CSVs for Category: 'streaming_audio' / 'Tor' from path: output_data/csv_files_organized_for_converter/streaming_audio/Tor
+  Processing 46 flow rows from streaming_audio/Tor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/streaming_audio/Tor:
+      Total rows input: 46
+      Rows processed (met basic criteria): 46
+      Rows skipped (too short before offset): 24
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 21
+      Total valid NPY segments generated: 21080
+  Saved NPY: output_data/npy_temp_files/streaming_audio/Tor/streaming_audio_Tor_ode_const_20.npy with shape (21080, 2, 20)
+
+Processing CSVs for Category: 'video' / 'NonTor' from path: output_data/csv_files_organized_for_converter/video/NonTor
+  Processing 3983 flow rows from video/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/video/NonTor:
+      Total rows input: 3983
+      Rows processed (met basic criteria): 3983
+      Rows skipped (too short before offset): 3394
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 588
+      Total valid NPY segments generated: 142909
+  Saved NPY: output_data/npy_temp_files/video/NonTor/video_NonTor_ode_const_20.npy with shape (142909, 2, 20)
+
+Processing CSVs for Category: 'video' / 'NonVPN' from path: output_data/csv_files_organized_for_converter/video/NonVPN
+  Processing 6774 flow rows from video/NonVPN for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/video/NonVPN:
+      Total rows input: 6774
+      Rows processed (met basic criteria): 6774
+      Rows skipped (too short before offset): 6545
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 228
+      Total valid NPY segments generated: 115092
+  Saved NPY: output_data/npy_temp_files/video/NonVPN/video_NonVPN_ode_const_20.npy with shape (115092, 2, 20)
+
+Processing CSVs for Category: 'video' / 'Tor' from path: output_data/csv_files_organized_for_converter/video/Tor
+  Processing 258 flow rows from video/Tor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/video/Tor:
+      Total rows input: 258
+      Rows processed (met basic criteria): 258
+      Rows skipped (too short before offset): 244
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 14
+      Total valid NPY segments generated: 77587
+  Saved NPY: output_data/npy_temp_files/video/Tor/video_Tor_ode_const_20.npy with shape (77587, 2, 20)
+
+Processing CSVs for Category: 'voip' / 'NonTor' from path: output_data/csv_files_organized_for_converter/voip/NonTor
+  Processing 2350 flow rows from voip/NonTor for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/voip/NonTor:
+      Total rows input: 2350
+      Rows processed (met basic criteria): 2350
+      Rows skipped (too short before offset): 2136
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 213
+      Total valid NPY segments generated: 66859
+  Saved NPY: output_data/npy_temp_files/voip/NonTor/voip_NonTor_ode_const_20.npy with shape (66859, 2, 20)
+
+Processing CSVs for Category: 'voip' / 'NonVPN' from path: output_data/csv_files_organized_for_converter/voip/NonVPN
+  Processing 6392 flow rows from voip/NonVPN for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/voip/NonVPN:
+      Total rows input: 6392
+      Rows processed (met basic criteria): 6392
+      Rows skipped (too short before offset): 6298
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 93
+      Total valid NPY segments generated: 57581
+  Saved NPY: output_data/npy_temp_files/voip/NonVPN/voip_NonVPN_ode_const_20.npy with shape (57581, 2, 20)
+
+Processing CSVs for Category: 'voip' / 'VPN' from path: output_data/csv_files_organized_for_converter/voip/VPN
+  Processing 1130 flow rows from voip/VPN for NPY segments...
+    Summary for output_data/csv_files_organized_for_converter/voip/VPN:
+      Total rows input: 1130
+      Rows processed (met basic criteria): 1130
+      Rows skipped (too short before offset): 1114
+      Rows skipped (format/conversion error): 0
+      Rows skipped (too short after offset or no valid segments): 15
+      Total valid NPY segments generated: 35943
+  Saved NPY: output_data/npy_temp_files/voip/VPN/voip_VPN_ode_const_20.npy with shape (35943, 2, 20)
+
+--- CSV to NPY conversion complete. Check folder: output_data/npy_temp_files ---
